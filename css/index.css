@@ -20,6 +20,19 @@ body{
     font-weight: 500;
 }
 
+.visually-hidden{
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    clip-path: inset(50%) !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+}
+
 a {
     text-decoration: none;
     color: var(--Gray-950);
@@ -36,7 +49,7 @@ a:hover{
     width: 74.4vw;
     border-radius: 20px;
     padding:6.13vw;
-    padding-bottom: 4.27vw;
+    padding-block-end: 4.27vw;
     box-shadow: 2.13vw 2.13vw 0 var(--Gray-950);
     background-color: var(--White);
 }
@@ -140,4 +153,11 @@ a:hover{
         width: 2.22vw; 
         height: 2.22vw
     }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0s !important;
+    transition-duration: 0s !important;
+  }
 }
